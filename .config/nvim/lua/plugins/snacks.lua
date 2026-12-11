@@ -93,6 +93,11 @@ return {
         },
       },
       sources = {
+        grep = {
+          ignored = true,
+          args = { "--max-filesize=10M" },
+          previewers = { file = { max_size = 10 * 1024 * 1024 } },
+        },
         grit_search = {
           title = "Grit Search",
           format = "file",
